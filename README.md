@@ -1,8 +1,4 @@
-## Hi there 👋
-
-**speedstarkawaii/speedstarkawaii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
+## Hi, I'm speed
 
 - 🔭 I’m currently working on stuff related to Mac
 - 🌱 I’m currently learning ARM assembly
