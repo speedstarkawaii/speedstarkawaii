@@ -1,8 +1,10 @@
-## Hi, I'm speed
+## HEY ITS SPEED! 🐆
 
-- 🔭 I’m currently working on stuff related to Mac
-- 🌱 I’m currently learning ARM assembly
-- 👯 I’m looking to collaborate on Roblox stuff
-- 📫 How to reach me: discord only!
-- ⚡ Fun fact: I started cheating when I was 9
-- 💻 I'm kinda off and on for Roblox exploits. I don't really focus on that stuff as much as I did back in the years.
+*ABOUT ME:*
+
+- 💻 I own a MacBook now. I don't use Windows anymore
+- 🧠 Learning ARM assembly
+- 🎧 I love Osamason
+- 🍎 Apple is my favorite company
+- 📫 Use my discord to contact me
+- 🚀 I love side quests when I'm focused on projects :c
